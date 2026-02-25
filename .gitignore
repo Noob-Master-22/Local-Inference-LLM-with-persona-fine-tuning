@@ -1,0 +1,30 @@
+# Base model weights - too large for GitHub
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*.ggml
+
+# Hugging Face cache
+.cache/
+hub/
+
+# Virtual environment
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+*.env
+
+# Datasets if large
+data/*.jsonl
+data/*.parquet
+datasets/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
